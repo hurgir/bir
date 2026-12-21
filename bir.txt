@@ -1,3 +1,17 @@
+[Adblock Plus]
+! Title: der
+! Description: S
+! Warning: This is the more agg
+! Homepage: 
+! License: 
+! Issues: 
+! Disclaimer: 
+! Expires: 8 hours
+! Last modified: 21 Dec 2026 15:05 UTC
+! Version: 2026.1221.1505.54
+! Syntax: AdBlock
+! Number of entries:
+!
 baykarmtal.ddns-ip.net
 baykartech.hf.space
 burkut.ddns-ip.net
